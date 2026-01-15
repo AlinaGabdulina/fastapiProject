@@ -17,20 +17,21 @@ FastAPI с асинхронной базой данных и готовой ко
 
 # Быстрый старт
 1. Настройка окружения
-# Создание виртуального окружения
+Создание виртуального окружения
+
 python -m venv venv
 
-# Активация (Windows)
+Активация (Windows)
 venv\Scripts\activate
 
-# Активация (Linux/Mac)
+Активация (Linux/Mac)
 source venv/bin/activate
 
 2. Установка зависимостей
-# Базовые зависимости
+Базовые зависимости
 pip install fastapi uvicorn pydantic aiosqlite sqlalchemy
 
-# Или с фиксированными версиями для стабильности
+Или с фиксированными версиями для стабильности
 pip install -r requirements.txt
 
 # Технологический стек
